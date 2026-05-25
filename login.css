@@ -1,0 +1,86 @@
+/* Zerar margens e definir fonte padrão do sistema */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Centraliza verticalmente na tela */
+}
+
+/* Container principal do formulário */
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    border-top: 5px solid #007bff; /* Barra azul padrão de destaque */
+}
+
+/* Título */
+h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* Espaçamento dos blocos de campos */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Estilização dos Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+    text-transform: capitalize; /* Deixa a primeira letra maiúscula */
+}
+
+/* Estilização das Caixas de Entrada (Inputs) */
+input[type="text"], 
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.2s;
+}
+
+/* Efeito ao clicar na caixa de texto */
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Botão de Enviar (Login) */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #007bff;
+    color: white;
+    transition: background 0.2s;
+    margin-top: 10px;
+}
+
+/* Efeito de passar o mouse no botão */
+button:hover {
+    background-color: #0056b3;
+}
